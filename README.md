@@ -14,6 +14,6 @@ Then open http://localhost:8000
 
 ## Test it
 
-1. Check that the headline says "Book a Demo".
+1. Check that the headline says "Schedule a Free Consultation With Our Team".
 2. Click the booking button.
 3. Check that the confirmation page opens.
