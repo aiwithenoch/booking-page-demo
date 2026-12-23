@@ -90,9 +90,9 @@ h3 {
 
 .button {
   display: inline-block;
-  padding: 16px 32px;
-  border-radius: 10px;
-  background: var(--accent);
+  padding: 20px 44px;
+  border-radius: 999px;
+  background: #0f7a4d;
   color: #ffffff;
   font-size: 1.0625rem;
   font-weight: 600;
