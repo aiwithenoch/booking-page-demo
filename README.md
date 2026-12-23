@@ -17,3 +17,13 @@ Then open http://localhost:8000
 1. Check that the headline says "Schedule a Free Consultation With Our Team".
 2. Click the booking button.
 3. Check that the confirmation page opens.
+
+## Live website
+
+https://aiwithenoch.github.io/booking-page-demo/
+
+## Project files
+
+- `index.html`: the booking page
+- `thanks.html`: the confirmation page
+- `styles.css`: the design
