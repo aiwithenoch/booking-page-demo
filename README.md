@@ -1,2 +1,19 @@
 # booking-page-demo
+
 A simple booking website built with AI
+
+## Run it
+
+Open `index.html` in your browser, or start a small local web server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000
+
+## Test it
+
+1. Check that the headline says "Book a Demo".
+2. Click the booking button.
+3. Check that the confirmation page opens.
