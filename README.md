@@ -1,6 +1,6 @@
 # booking-page-demo
 
-A simple booking website built with AI
+A simple booking website built with AI. This sentence was added directly on GitHub.
 
 ## Run it
 
